@@ -62,3 +62,16 @@ uv auth logout http://localhost:8081
 uv init --script main.py
 uv run main.py
 ```
+
+## uv jupyter notebook
+```
+mkdir uv-notebook
+cd uv-notebook
+uv python pin 3.13
+uv init
+uv add jupyter ipympl jupyterlab-widgets numpy pandas matplotlib
+uv add --dev pytest black ruff
+
+uv run jupyter notebook
+
+```
